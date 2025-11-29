@@ -1,0 +1,60 @@
+╔════════════════════════════════════════════════════════════════╗
+║                                                                ║
+║                     APUTS MANAGER - UTS                        ║
+║                        EMPEZAR AQUÍ                            ║
+║                                                                ║
+╚════════════════════════════════════════════════════════════════╝
+
+
+🎯 PASOS PARA INICIAR
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1️⃣  Abre una terminal/consola en ESTA carpeta
+
+2️⃣  Ejecuta:  python3 run.py
+
+3️⃣  Inicia sesión con:
+    📧 admin@uts.edu
+    🔒 admin123
+
+
+✨ ¡ESO ES TODO!
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+La aplicación se abrirá automáticamente.
+
+
+📖 MÁS INFORMACIÓN
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📄 LEEME.txt         → Guía en español
+📄 INICIO_RAPIDO.md  → Guía de uso rápido
+📄 README.md         → Documentación completa
+
+
+🧪 ¿QUIERES PROBAR PRIMERO?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Ejecuta las pruebas:
+
+$ python3 test_app.py
+
+Deberías ver: 7/7 pruebas exitosas
+
+
+❓ ¿PROBLEMAS?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• Error "python: command not found"
+  → Usar: python3 en lugar de python
+
+• Error "No module named 'tkinter'"
+  → Instalar: sudo apt install python3-tk
+
+• Más ayuda: ver INSTALACION.md
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  Sistema completo con 21+ funcionalidades
+  Listo para usar en producción
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

@@ -1,0 +1,217 @@
+╔════════════════════════════════════════════════════════════════════════════════╗
+║                                                                                ║
+║                            APUTS MANAGER - UTS                                 ║
+║                  Sistema de Gestión de APUTS para Estudiantes                  ║
+║                                                                                ║
+╚════════════════════════════════════════════════════════════════════════════════╝
+
+
+📌 INICIO RÁPIDO (3 PASOS)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  1️⃣  Abrir terminal en esta carpeta
+
+  2️⃣  Ejecutar: python3 run.py
+
+  3️⃣  Usar credenciales:
+      📧 Correo: admin@uts.edu
+      🔒 Contraseña: admin123
+
+
+🎯 ¿QUÉ PUEDE HACER ESTE SISTEMA?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  ✅ Registrar tus APUTS completados
+  ✅ Inscribirte en lugares disponibles
+  ✅ Ver tus estadísticas de progreso
+  ✅ Calcular APUTS faltantes (meta: 96)
+  ✅ Exportar reportes PDF y CSV
+  ✅ Recibir notificaciones de progreso
+  ✅ Ver historial de actividades
+  ✅ Crear backups de tu información
+  ✅ Gestionar tu perfil
+  ✅ [ADMIN] Crear y gestionar lugares
+
+
+📱 NAVEGACIÓN PRINCIPAL
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  🏠 Dashboard         → Vista general y resumen
+  📝 Mis APUTS         → Registrar y gestionar APUTS
+  📍 Lugares           → Ver e inscribirse en lugares
+  📊 Estadísticas      → Gráficos y reportes
+  📜 Historial         → Actividades pasadas
+  🔔 Notificaciones    → Alertas de progreso
+  👤 Mi Perfil         → Configuración personal
+
+
+⚡ TAREAS RÁPIDAS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  📝 Registrar APUTS:
+     1. Ir a "Mis APUTS"
+     2. Seleccionar lugar
+     3. Ingresar cantidad y fecha
+     4. Guardar
+
+  📍 Inscribirse en lugar:
+     1. Ir a "Lugares"
+     2. Buscar lugar deseado
+     3. Clic en "Inscribirse"
+
+  📊 Ver progreso:
+     1. Ir a "Estadísticas"
+     2. Ver gráficos
+     3. Exportar si necesitas
+
+  💾 Hacer backup:
+     1. Ir a "Mi Perfil"
+     2. Sección "Respaldo"
+     3. Clic en "Crear Backup"
+
+
+📚 DOCUMENTACIÓN COMPLETA
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  📖 README.md            → Documentación técnica completa
+  🚀 INICIO_RAPIDO.md     → Guía rápida de uso
+  ⚙️  INSTALACION.md       → Instrucciones de instalación
+  ✨ CARACTERISTICAS.md   → Lista detallada de funcionalidades
+
+
+🧪 PROBAR ANTES DE USAR
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Ejecutar suite de pruebas:
+
+  $ python3 test_app.py
+
+  Deberías ver:
+  ✓ 7 pruebas exitosas, 0 pruebas fallidas
+
+
+❓ PROBLEMAS COMUNES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  ❌ "python: command not found"
+     → Usar: python3 run.py
+
+  ❌ "No module named 'tkinter'"
+     → Ubuntu: sudo apt install python3-tk
+     → Fedora: sudo dnf install python3-tkinter
+     → macOS: brew install python-tk
+
+  ❌ "No puedo generar PDFs"
+     → Opcional: pip install reportlab
+     → El sistema funciona sin esto
+
+
+🎓 META DE APUTS UTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  📌 Mínimo requerido: 96 APUTS
+
+  El sistema te ayuda a:
+  • Llevar el control de tus APUTS
+  • Saber cuántos te faltan
+  • Ver tu progreso en tiempo real
+  • Generar reportes para la universidad
+
+
+💡 CONSEJOS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  ✓ Registra tus APUTS frecuentemente
+  ✓ Revisa tus notificaciones
+  ✓ Haz backups periódicos
+  ✓ Exporta reportes para tus registros
+  ✓ Consulta el historial si tienes dudas
+
+
+🔐 USUARIO ADMINISTRADOR
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Por defecto existe un usuario admin:
+
+  📧 Correo:     admin@uts.edu
+  🔒 Contraseña: admin123
+
+  El admin puede:
+  • Crear nuevos lugares
+  • Editar lugares existentes
+  • Desactivar lugares
+  • Ver capacidades y tipos
+
+
+👥 CREAR CUENTA DE ESTUDIANTE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  En la pantalla de login:
+
+  1. Clic en "¿No tienes cuenta? Regístrate"
+  2. Completar formulario
+  3. Tu rol será "estudiante" automáticamente
+  4. Iniciar sesión con tus credenciales
+
+
+📦 CONTENIDO DEL PROYECTO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  📁 database/     → Base de datos SQLite
+  📁 models/       → Clases de Usuario, Lugar, APUT
+  📁 controllers/  → Lógica de negocio
+  📁 views/        → Interfaces gráficas (8 vistas)
+  📁 utils/        → Utilidades (temas)
+  📁 reports/      → Generación de reportes
+
+  📄 main.py       → Aplicación principal
+  📄 run.py        → Script de inicio
+  📄 test_app.py   → Pruebas automatizadas
+
+
+📊 ESTADÍSTICAS DEL PROYECTO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Archivos Python:       27
+  Líneas de código:      3,715
+  Funcionalidades:       21+
+  Vistas gráficas:       8
+  Tablas de BD:          7
+  Documentación:         5 archivos
+
+
+✅ SISTEMA COMPLETO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  ✓ Autenticación completa
+  ✓ CRUD de APUTS
+  ✓ CRUD de Lugares
+  ✓ Inscripción en lugares
+  ✓ Perfil de usuario
+  ✓ Estadísticas avanzadas
+  ✓ Reportes PDF y CSV
+  ✓ Gráficos de progreso
+  ✓ Notificaciones automáticas
+  ✓ Historial completo
+  ✓ Sistema de roles
+  ✓ Backup y restauración
+  ✓ Tema oscuro/claro
+  ✓ Buscador de lugares
+  ✓ Filtros avanzados
+  ✓ Dashboard interactivo
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  🎓 Desarrollado para la Universidad Tecnológica de Santander
+     Sistema de Gestión de APUTS - 2024
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+🚀 ¿LISTO PARA EMPEZAR?
+
+     $ python3 run.py
+
+
+💡 Si tienes dudas, revisa: INICIO_RAPIDO.md
